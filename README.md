@@ -271,7 +271,7 @@ Example:
 Clone the repository
 
 ```bash
-git clone https://github.com/shr-i-ram/vqc.git
+git clone https://github.com/Shr-i-ram/VQC-in-Qiskit-for-Ionosphere-Classification.git
 
 cd vqc-ionosphere
 ```
