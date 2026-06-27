@@ -256,13 +256,12 @@ The training script automatically generates the following visualizations:
 
 Example:
 
-```markdown
 ![Accuracy Comparison](figures/accuracy_comparison.png)
 
 ![MLP Confusion Matrix](figures/confusion_matrix_mlp.png)
 
 ![VQC Confusion Matrix](figures/confusion_matrix_vqc.png)
-```
+
 
 ---
 
